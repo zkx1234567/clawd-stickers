@@ -1108,7 +1108,7 @@ def tg512(im):
     return out
 
 
-FFMPEG = r"E:\LAMMPS 30Sep2026\bin\ffmpeg.exe"
+FFMPEG = os.environ.get("FFMPEG", "ffmpeg")  # 可用环境变量 FFMPEG 指定路径
 
 
 def save_webm(frames, durs, path):
